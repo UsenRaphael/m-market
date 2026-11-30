@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes the page fit phone screens properly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register as a Professional | M Market</title>
+  <!-- Connects our styling file to this page -->
+  <!-- Google Font for the logo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER: logo on the left, links on the right ===== -->
+  <header class="header">
+    <a href="index.html" class="logo">M Market</a>
+    <nav class="nav">
+      <a href="services.html">🏗️ Browse</a>
+      <a href="register.html" class="nav-pro">Register as a Professional ★</a>
+      <a href="chat.html" class="nav-msg">💬 <span class="nav-label">Messages</span></a>
+      <a href="login.html" class="nav-login" id="authLink">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- ===== REGISTRATION FORM ===== -->
+  <main class="form-page">
+
+    <div class="form-head">
+      <h1>Register as a Professional</h1>
+      <p>Join M Market and let people in Akwa Ibom find you. It takes about 2 minutes. You need to be logged in to register.</p>
+    </div>
+
+    <div class="form-card">
+
+      <form id="registerForm" novalidate>
+
+        <div class="field" data-field="name">
+          <label for="name">Full name or business name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Emem Okon Construction" />
+          <p class="error-msg"></p>
+        </div>
+
+        <div class="row">
+          <div class="field" data-field="category">
+            <label for="category">Your trade or profession</label>
+            <select id="category" name="category">
+              <option value="">Choose one...</option>
+            <option value="Architecture">Architecture</option>
+            <option value="Interior Design">Interior Design</option>
+            <option value="Plumbing">Plumbing</option>
+            <option value="Electrical">Electrical</option>
+            <option value="Painting">Painting</option>
+            <option value="Tiling">Tiling</option>
+            <option value="Roofing">Roofing</option>
+            <option value="Welding">Welding</option>
+            <option value="Carpentry">Carpentry</option>
+            <option value="Bricklaying">Bricklaying</option>
+            <option value="Land Surveying">Land Surveying</option>
+            <option value="Structural Engineering">Structural Engineering</option>
+            <option value="POP Ceiling">POP Ceiling</option>
+            <option value="Solar and Inverter">Solar and Inverter</option>
+            <option value="Landscaping">Landscaping</option>
+            <option value="Other (building related)">Other (building related)</option>
+            </select>
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="field" data-field="experience">
+            <label for="experience">Years of experience</label>
+            <select id="experience" name="experience">
+              <option value="">Choose one...</option>
+              <option value="Less than 1 year">Less than 1 year</option>
+              <option value="1 to 3 years">1 to 3 years</option>
+              <option value="3 to 5 years">3 to 5 years</option>
+              <option value="5 to 10 years">5 to 10 years</option>
+              <option value="More than 10 years">More than 10 years</option>
+            </select>
+            <p class="error-msg"></p>
+          </div>
+        </div>
+
+        <div class="field" data-field="area">
+          <label for="area">Town or area in Akwa Ibom</label>
+          <input type="text" id="area" name="area" placeholder="e.g. Uyo, Eket, Ikot Ekpene" />
+          <p class="error-msg"></p>
+        </div>
+
+        <div class="row">
+          <div class="field" data-field="phone">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="0803 123 4567" />
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="field" data-field="whatsapp">
+            <label for="whatsapp">WhatsApp number <span class="hint">(optional)</span></label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="0803 123 4567" />
+            <p class="error-msg"></p>
+          </div>
+        </div>
+
+        <label class="checkbox same-line">
+          <input type="checkbox" id="sameAsPhone" />
+          <span>My WhatsApp number is the same as my phone number</span>
+        </label>
+
+        <div class="field" data-field="email">
+          <label for="email">Email <span class="hint">(optional)</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" />
+          <p class="error-msg"></p>
+        </div>
+
+        <div class="field" data-field="about">
+          <label for="about">Tell people about your work</label>
+          <textarea id="about" name="about" rows="5" maxlength="300" placeholder="What do you do, what have you built, and what makes you good at it?"></textarea>
+          <p class="counter"><span id="aboutCount">0</span>/300</p>
+          <p class="error-msg"></p>
+        </div>
+
+        <div class="field" data-field="photos">
+          <label>Photos of your past work <span class="hint">(optional, up to 5)</span></label>
+          <label for="photos" class="upload">📷 Click to choose photos</label>
+          <input type="file" id="photos" name="photos" accept="image/*" multiple hidden />
+          <div class="previews" id="previews"></div>
+          <p class="error-msg"></p>
+        </div>
+
+        <div class="field" data-field="terms">
+          <label class="checkbox">
+            <input type="checkbox" id="terms" name="terms" />
+            <span>I agree to the <a href="#" class="link">Terms</a> and <a href="#" class="link">Privacy Policy</a>.</span>
+          </label>
+          <p class="error-msg"></p>
+        </div>
+
+        <p class="form-error" id="formError" hidden>Something went wrong. Please try again.</p>
+
+        <button type="submit" class="submit-btn" id="submitBtn">Submit Registration</button>
+
+      </form>
+
+      <!-- Shown after a successful submit -->
+      <div class="success" id="successBox" hidden>
+        <div class="big">✅</div>
+        <h2>Thank you, <span id="successName"></span>!</h2>
+        <p>Your details have been received. We will contact you once your listing is ready.</p>
+        <a href="index.html" class="btn success-btn">Back to Home</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <!-- Call-to-action banner -->
+      <div class="cta">
+        <div>
+          <h3>Have a building project in mind?</h3>
+          <p>Find an architect, builder or tradesperson and get started today.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="services.html" class="cta-btn solid">Browse Services</a>
+          <a href="register.html" class="cta-btn outline">Join as a Professional</a>
+        </div>
+      </div>
+
+      <!-- Main area: about on the left, links on the right -->
+      <div class="footer-main">
+
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">M Market</a>
+          <p>Connecting you with trusted building and design professionals.</p>
+          <p class="contact-line">✉️ hello@mmarket.com</p>
+          <p class="contact-line">📍 Akwa Ibom, Nigeria</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="X">X</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>Explore</h4>
+            <a href="services.html">Browse Services</a>
+            <a href="index.html#categories">Categories</a>
+            <a href="index.html#services">Trending</a>
+            <a href="index.html#why">Why M Market</a>
+            <a href="register.html">Join as a Professional</a>
+          </div>
+          <div>
+            <h4>Help</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Safety Tips</a>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 M Market. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Sitemap</a>
+          <a href="#" class="to-top" aria-label="Back to top">&uarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- All the JavaScript lives in script.js -->
+  <script src="script.js"></script>
+
+</body>
+</html>

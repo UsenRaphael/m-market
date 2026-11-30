@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Services | M Market</title>
+  <!-- Google Font for the logo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">M Market</a>
+    <nav class="nav">
+      <a href="services.html">🏗️ Browse</a>
+      <a href="register.html" class="nav-pro">Register as a Professional ★</a>
+      <a href="chat.html" class="nav-msg">💬 <span class="nav-label">Messages</span></a>
+      <a href="login.html" class="nav-login" id="authLink">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="section">
+
+    <div class="page-head">
+      <h1>All Services</h1>
+      <button class="filter-btn" id="filterBtn">⚙️ Filter</button>
+    </div>
+
+    <div class="filter-panel" id="filterPanel">
+      <h4>Category</h4>
+      <div class="chips">
+        <button class="chip active" data-category="All">All</button>
+        <button class="chip" data-category="Architecture">Architecture</button>
+        <button class="chip" data-category="Interior Design">Interior Design</button>
+        <button class="chip" data-category="Plumbing">Plumbing</button>
+        <button class="chip" data-category="Electrical">Electrical</button>
+        <button class="chip" data-category="Painting">Painting</button>
+        <button class="chip" data-category="Tiling">Tiling</button>
+        <button class="chip" data-category="Roofing">Roofing</button>
+        <button class="chip" data-category="Welding">Welding</button>
+        <button class="chip" data-category="Carpentry">Carpentry</button>
+        <button class="chip" data-category="Bricklaying">Bricklaying</button>
+        <button class="chip" data-category="Land Surveying">Land Surveying</button>
+        <button class="chip" data-category="Structural Engineering">Structural Engineering</button>
+        <button class="chip" data-category="POP Ceiling">POP Ceiling</button>
+        <button class="chip" data-category="Solar and Inverter">Solar and Inverter</button>
+        <button class="chip" data-category="Landscaping">Landscaping</button>
+      </div>
+    </div>
+
+    <div class="search" style="margin-top:0;padding:0;justify-content:flex-start;">
+      <input type="text" id="searchInput" placeholder="Search by name, trade or area..." />
+      <button type="button" id="searchBtn">Search</button>
+    </div>
+
+    <!-- script.js fills this grid with real professionals -->
+    <div class="grid" id="servicesGrid" style="margin-top:20px;"></div>
+
+    <p class="empty" id="emptyMsg">No professionals found. Try another category or search.</p>
+
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <!-- Call-to-action banner -->
+      <div class="cta">
+        <div>
+          <h3>Have a building project in mind?</h3>
+          <p>Find an architect, builder or tradesperson and get started today.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="services.html" class="cta-btn solid">Browse Services</a>
+          <a href="register.html" class="cta-btn outline">Join as a Professional</a>
+        </div>
+      </div>
+
+      <!-- Main area: about on the left, links on the right -->
+      <div class="footer-main">
+
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">M Market</a>
+          <p>Connecting you with trusted building and design professionals.</p>
+          <p class="contact-line">✉️ hello@mmarket.com</p>
+          <p class="contact-line">📍 Akwa Ibom, Nigeria</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="X">X</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>Explore</h4>
+            <a href="services.html">Browse Services</a>
+            <a href="index.html#categories">Categories</a>
+            <a href="index.html#services">Trending</a>
+            <a href="index.html#why">Why M Market</a>
+            <a href="register.html">Join as a Professional</a>
+          </div>
+          <div>
+            <h4>Help</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Safety Tips</a>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 M Market. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Sitemap</a>
+          <a href="#" class="to-top" aria-label="Back to top">&uarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- All the JavaScript lives in script.js -->
+  <script src="script.js"></script>
+
+</body>
+</html>

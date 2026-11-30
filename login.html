@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Sign Up | M Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">M Market</a>
+    <nav class="nav">
+      <a href="services.html">🏗️ Browse</a>
+      <a href="register.html" class="nav-pro">Register as a Professional ★</a>
+      <a href="chat.html" class="nav-msg">💬 <span class="nav-label">Messages</span></a>
+      <a href="login.html" class="nav-login" id="authLink">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="form-page auth-page">
+
+    <div class="form-card">
+
+      <!-- Two tabs: switch between logging in and signing up -->
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-mode="login">Log in</button>
+        <button type="button" class="auth-tab" data-mode="signup">Sign up</button>
+      </div>
+
+      <form id="authForm" novalidate>
+
+        <!-- Only shown in Sign up mode -->
+        <div class="field" id="nameField" hidden>
+          <label for="authName">Your name</label>
+          <input type="text" id="authName" autocomplete="name" placeholder="e.g. Emem Okon" />
+        </div>
+
+        <div class="field">
+          <label for="authEmail">Email</label>
+          <input type="email" id="authEmail" autocomplete="email" placeholder="you@example.com" />
+        </div>
+
+        <div class="field">
+          <label for="authPassword">Password</label>
+          <input type="password" id="authPassword" autocomplete="current-password" placeholder="At least 6 characters" />
+        </div>
+
+        <p class="form-error" id="authError" hidden></p>
+
+        <button type="submit" class="submit-btn" id="authSubmit">Log in</button>
+      </form>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

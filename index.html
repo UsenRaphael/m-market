@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes the page fit phone screens properly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Market</title>
+  <!-- Connects our styling file to this page -->
+  <!-- Google Font for the logo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ===== HEADER: logo on the left, links on the right ===== -->
+  <header class="header">
+    <a href="index.html" class="logo">M Market</a>
+    <nav class="nav">
+      <a href="services.html">🏗️ Browse</a>
+      <a href="register.html" class="nav-pro">Register as a Professional ★</a>
+      <a href="chat.html" class="nav-msg">💬 <span class="nav-label">Messages</span></a>
+      <a href="login.html" class="nav-login" id="authLink">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO: the big first message visitors see ===== -->
+  <section class="hero">
+
+    <!-- Slider goes FIRST so it sits behind everything -->
+    <div class="slider">
+      <div class="slider-track">
+        <img src="images/slide1.jpg" alt="Slide 1" />
+        <img src="images/slide2.jpg" alt="Slide 2" />
+        <img src="images/slide3.jpg" alt="Slide 3" />
+        <!-- Copy of the first picture so the loop never jumps -->
+        <img src="images/slide1.jpg" alt="" aria-hidden="true" />
+      </div>
+    </div>
+
+    <!-- Your text lives in this wrapper so it can sit on top -->
+    <div class="hero-content">
+      <h1>Find trusted services, fast.</h1>
+      <p>Connect with building and design professionals near you.</p>
+      <a href="#services" class="btn">Browse Services</a>
+    </div>
+
+  </section>
+
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search for a service..." />
+    <button type="button" id="searchBtn">Search</button>
+  </div>
+
+  <!-- ===== TOP CATEGORIES ===== -->
+  <section class="section" id="categories">
+    <div class="section-top">
+      <h2>Top Categories</h2>
+      <a href="services.html">View all services &rarr;</a>
+    </div>
+    <p class="section-sub">Find building and design professionals near you.</p>
+
+    <div class="cat-grid">
+      <a href="services.html?category=Architecture" class="cat">
+        <span class="cat-icon">📐</span>
+        <span class="cat-name">Architecture</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Interior%20Design" class="cat">
+        <span class="cat-icon">🛋️</span>
+        <span class="cat-name">Interior Design</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Plumbing" class="cat">
+        <span class="cat-icon">🚰</span>
+        <span class="cat-name">Plumbing</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Electrical" class="cat">
+        <span class="cat-icon">⚡</span>
+        <span class="cat-name">Electrical</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Painting" class="cat">
+        <span class="cat-icon">🎨</span>
+        <span class="cat-name">Painting</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Tiling" class="cat">
+        <span class="cat-icon">🔳</span>
+        <span class="cat-name">Tiling</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Roofing" class="cat">
+        <span class="cat-icon">🏠</span>
+        <span class="cat-name">Roofing</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Welding" class="cat">
+        <span class="cat-icon">🔥</span>
+        <span class="cat-name">Welding</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Carpentry" class="cat">
+        <span class="cat-icon">🪚</span>
+        <span class="cat-name">Carpentry</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Bricklaying" class="cat">
+        <span class="cat-icon">🧱</span>
+        <span class="cat-name">Bricklaying</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Land%20Surveying" class="cat">
+        <span class="cat-icon">🗺️</span>
+        <span class="cat-name">Land Surveying</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Structural%20Engineering" class="cat">
+        <span class="cat-icon">🏗️</span>
+        <span class="cat-name">Structural Engineering</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=POP%20Ceiling" class="cat">
+        <span class="cat-icon">🏛️</span>
+        <span class="cat-name">POP Ceiling</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Solar%20and%20Inverter" class="cat">
+        <span class="cat-icon">☀️</span>
+        <span class="cat-name">Solar and Inverter</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+      <a href="services.html?category=Landscaping" class="cat">
+        <span class="cat-icon">🌿</span>
+        <span class="cat-name">Landscaping</span>
+        <span class="cat-arrow">&rsaquo;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING SERVICES: 10 empty boxes ===== -->
+  <section class="section" id="services">
+    <div class="section-top">
+      <h2>Trending Services</h2>
+    </div>
+
+    <!-- script.js fills this grid with real professionals -->
+    <div class="grid" id="trendingGrid"></div>
+    <p class="empty" id="trendingEmpty">No professionals have registered yet. <a href="register.html" style="color:#2563eb;font-weight:600;">Be the first to join</a>.</p>
+    </section>
+
+  <!-- ===== WHY M MARKET ===== -->
+  <section class="section" id="why">
+    <div class="why-wrap">
+
+      <div class="why-left">
+        <h2 class="why-title reveal">Why <span>M Market</span>?</h2>
+
+        <div class="why-card reveal">
+          <span class="why-icon">✅</span>
+          <div>
+            <h3>All Building Professionals in One Place</h3>
+            <p>Browse architects, builders and tradespeople, and find the right person for your project.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal" style="transition-delay: 0.15s;">
+          <span class="why-icon">🤝</span>
+          <div>
+            <h3>Connect Directly</h3>
+            <p>Reach out to professionals yourself and agree on the job and the price together.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal" style="transition-delay: 0.3s;">
+          <span class="why-icon">📍</span>
+          <div>
+            <h3>Professionals Near You</h3>
+            <p>Find building experts in your area who are ready to start.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-highlight reveal" style="transition-delay: 0.2s;">
+        <div class="shield">🏗️</div>
+        <h3><span class="count" data-target="15">0</span>+ Building Categories</h3>
+        <p>From architects to plumbers, find the right professional for your project.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <!-- Call-to-action banner -->
+      <div class="cta">
+        <div>
+          <h3>Have a building project in mind?</h3>
+          <p>Find an architect, builder or tradesperson and get started today.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="services.html" class="cta-btn solid">Browse Services</a>
+          <a href="register.html" class="cta-btn outline">Join as a Professional</a>
+        </div>
+      </div>
+
+      <!-- Main area: about on the left, links on the right -->
+      <div class="footer-main">
+
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">M Market</a>
+          <p>Connecting you with trusted building and design professionals.</p>
+          <p class="contact-line">✉️ hello@mmarket.com</p>
+          <p class="contact-line">📍 Akwa Ibom, Nigeria</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="X">X</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>Explore</h4>
+            <a href="services.html">Browse Services</a>
+            <a href="index.html#categories">Categories</a>
+            <a href="index.html#services">Trending</a>
+            <a href="index.html#why">Why M Market</a>
+            <a href="register.html">Join as a Professional</a>
+          </div>
+          <div>
+            <h4>Help</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Safety Tips</a>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 M Market. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Sitemap</a>
+          <a href="#" class="to-top" aria-label="Back to top">&uarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+  <!-- All the JavaScript lives in script.js -->
+  <script src="script.js"></script>
+
+</body>
+</html>

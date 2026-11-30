@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes the page fit phone screens properly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messages | M Market</title>
+  <!-- Connects our styling file to this page -->
+  <!-- Google Font for the logo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER: logo on the left, links on the right ===== -->
+  <header class="header">
+    <a href="index.html" class="logo">M Market</a>
+    <nav class="nav">
+      <a href="services.html">🏗️ Browse</a>
+      <a href="register.html" class="nav-pro">Register as a Professional ★</a>
+      <a href="chat.html" class="nav-msg">💬 <span class="nav-label">Messages</span></a>
+      <a href="login.html" class="nav-login" id="authLink">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- ===== MESSAGES ===== -->
+  <main class="chat-page">
+
+    <div class="chat-app" id="chatApp">
+
+      <!-- Left: list of conversations -->
+      <aside class="chat-list">
+        <div class="chat-list-head"><h2>Messages</h2></div>
+        <div id="convos"></div>
+      </aside>
+
+      <!-- Right: the open conversation -->
+      <section class="chat-panel">
+
+        <div class="chat-empty" id="chatEmpty">
+          <div class="big">💬</div>
+          <p>Choose a conversation to start chatting.</p>
+        </div>
+
+        <div class="chat-window" id="chatWindow" hidden>
+
+          <div class="chat-top">
+            <button type="button" class="back-btn" id="backBtn" aria-label="Back to conversations">&larr;</button>
+            <div class="avatar" id="chatAvatar"></div>
+            <div class="chat-who">
+              <strong id="chatName"></strong>
+              <span id="chatSub"></span>
+            </div>
+          </div>
+
+          <div class="messages" id="messages"></div>
+
+          <form class="chat-input" id="chatForm">
+            <textarea id="chatText" rows="1" placeholder="Type a message..." aria-label="Type a message"></textarea>
+            <button type="submit" class="send-btn" aria-label="Send">&#10148;</button>
+          </form>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- All the JavaScript lives in script.js -->
+  <script src="script.js"></script>
+
+</body>
+</html>
